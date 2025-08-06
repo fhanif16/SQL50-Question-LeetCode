@@ -16,4 +16,6 @@ Write a solution to find the ids of products that are both low fat and recyclabl
 
 Return the result table in any order.
 
+-- Answer
+
 select product_id from products where low_fats = "Y" and recyclable = "Y"
